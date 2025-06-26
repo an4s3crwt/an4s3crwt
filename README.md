@@ -1,1 +1,1 @@
-![GIF](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDekalog%3A_One&psig=AOvVaw30Xbbit-caYC3wlPJk5jUa&ust=1751028001569000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqGAoTCKjC7-ONj44DFQAAAAAdAAAAABCGAQ)
+![GIF](https://upload.wikimedia.org/wikipedia/en/a/a7/Decalogue_jeden.jpg)
