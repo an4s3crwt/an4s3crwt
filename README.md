@@ -1,1 +1,1 @@
-![GIF](https://i.pinimg.com/originals/ce/61/d7/ce61d79c4db318e4dfa15185213e9f4f.gif)
+![GIF](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDekalog%3A_One&psig=AOvVaw30Xbbit-caYC3wlPJk5jUa&ust=1751028001569000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqGAoTCKjC7-ONj44DFQAAAAAdAAAAABCGAQ)
