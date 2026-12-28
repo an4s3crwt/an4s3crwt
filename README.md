@@ -74,8 +74,8 @@ Desarrolladora web formada en **Desarrollo de Aplicaciones Web (DAW)**, interesa
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=an4s3crwt&show_icons=true&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&locale=es" alt="Estadísticas de GitHub de Ana Gilabert Lucas" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=an4s3crwt&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&locale=es" alt="Lenguajes más usados por Ana Gilabert Lucas" />
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=an4s3crwt&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=an4s3crwt&layout=compact&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e)
 
 </div>
 
