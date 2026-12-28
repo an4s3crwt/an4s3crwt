@@ -68,16 +68,6 @@ Desarrolladora web formada en **Desarrollo de Aplicaciones Web (DAW)**, interesa
 | :--- | :--- | :--- |
 | [**`VorkutaFlightRadar`**](https://github.com/an4s3crwt/VorkutaFlightRadar) | Aplicación web full-stack en monorepo con API REST, autenticación con Firebase, base de datos PostgreSQL y despliegue en producción (Vercel + Render/Docker). | `React` `Vite` `Laravel` `Docker` `PostgreSQL` `Firebase` |
 
----
-
-### Actividad en GitHub
-
-<div align="center">
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=an4s3crwt&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=an4s3crwt&layout=compact&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e)
-
-</div>
 
 ---
 
